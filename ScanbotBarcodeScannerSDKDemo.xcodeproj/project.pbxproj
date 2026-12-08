@@ -406,7 +406,7 @@
 			repositoryURL = "https://github.com/doo/scanbot-barcode-scanner-sdk-ios-spm";
 			requirement = {
 				kind = exactVersion;
-				version = "11.0.0-RC4";
+				version = "11.0.0-RC8";
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
