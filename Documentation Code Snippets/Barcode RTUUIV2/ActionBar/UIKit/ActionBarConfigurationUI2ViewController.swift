@@ -6,6 +6,7 @@
 //
 
 import Foundation
+// @Tag("Action bar")
 import ScanbotBarcodeScannerSDK
 
 class ActionBarConfigurationUI2ViewController: UIViewController {
@@ -79,3 +80,4 @@ class ActionBarConfigurationUI2ViewController: UIViewController {
         }
     }
 }
+// @EndTag("Action bar")
